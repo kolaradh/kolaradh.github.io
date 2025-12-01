@@ -1,0 +1,71 @@
+<!-- shared/layout-static.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{PAGE_TITLE}}</title>
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  
+
+  <link rel="shortcut icon" href="images/favicon.ico">
+
+  <!-- Extra CSS per page -->
+  {{EXTRA_CSS}}
+
+  <!-- Shared JS -->
+  <script src="js/main.js" defer></script>
+  <script src="js/feedback.js" defer></script>
+  {{EXTRA_JS}}
+</head>
+
+<body>
+
+  <!-- MAIN NAVBAR -->
+  <nav class="topnav">
+    <div class="nav-inner">
+      <div class="nav-left">Adhvik’s Website</div>
+
+      <button id="menuBtn" class="menu-btn">
+        <img src="images/menu-bar.png" alt="Menu">
+      </button>
+
+      <ul id="navLinks" class="nav-right">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="piano.html">Piano</a></li>
+
+        <li>
+          <a class="linkedin"
+             href="https://www.linkedin.com/in/adhvik-kunal-kolar-56a18b255/"
+             target="_blank">
+             <img class="icon" src="images/social-linkedin.png" alt="LinkedIn">
+             <span class="text">LinkedIn</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  {{MAIN_CONTENT}}
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      © <span id="year"></span> Adhvik Kunal Kolar
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+  </script>
+</body>
+</html>

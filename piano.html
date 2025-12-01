@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piano – Adhvik</title>
+
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/piano.css">
+</head>
+
+<body>
+
+  <header class="banner">
+    <img src="images/banner.jpg" class="banner-img">
+  </header>
+
+  <nav class="topnav">
+    <div class="nav-inner">
+      <div class="nav-left">Adhvik’s Website</div>
+      <button id="menuBtn" class="menu-btn">
+        <img src="images/menu-bar.png">
+      </button>
+      <ul id="navLinks" class="nav-right">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="piano.html" class="active">Piano</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page-main">
+
+    <section class="one-col" style="text-align:center; margin-top:2rem;">
+      <blockquote style="font-size:1.25rem; font-style:italic;">
+        “Behold piano great and old…”
+      </blockquote>
+    </section>
+
+    <hr style="margin:0 auto 2rem auto; width:80%;">
+
+    <section class="piano-wrap">
+      <h2 class="piano-title">The Great Old One</h2>
+
+      <div id="pianoBox" class="piano-box">
+        <div id="piano" class="piano" tabindex="0">
+
+          <!-- White Keys -->
+          <div class="key white" data-code="65"><span class="label">A</span></div>
+          <div class="key white" data-code="83"><span class="label">S</span></div>
+          <div class="key white" data-code="68"><span class="label">D</span></div>
+          <div class="key white" data-code="70"><span class="label">F</span></div>
+          <div class="key white" data-code="71"><span class="label">G</span></div>
+          <div class="key white" data-code="72"><span class="label">H</span></div>
+          <div class="key white" data-code="74"><span class="label">J</span></div>
+          <div class="key white" data-code="75"><span class="label">K</span></div>
+          <div class="key white" data-code="76"><span class="label">L</span></div>
+          <div class="key white" data-code="186"><span class="label">;</span></div>
+
+          <!-- Black Keys -->
+          <div class="key black" data-code="87"><span class="label">W</span></div>
+          <div class="key black" data-code="69"><span class="label">E</span></div>
+          <div class="key black" data-code="84"><span class="label">T</span></div>
+          <div class="key black" data-code="89"><span class="label">Y</span></div>
+          <div class="key black" data-code="85"><span class="label">U</span></div>
+          <div class="key black" data-code="79"><span class="label">O</span></div>
+          <div class="key black" data-code="80"><span class="label">P</span></div>
+
+        </div>
+      </div>
+
+      <div id="awakening" class="awakening">
+        <div class="awakening-text">I have awoken.</div>
+        <img src="images/piano-4.png">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      © <span id="year"></span> Adhvik Kunal Kolar
+    </div>
+  </footer>
+
+  <script src="js/piano.js"></script>
+  <audio id="creepy" src="audio/Creepy-piano-sound-effect.mp3"></audio>
+
+</body>
+</html>

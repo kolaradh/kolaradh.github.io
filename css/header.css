@@ -1,0 +1,16 @@
+/* Header / banner */
+.banner {
+    margin: 0;
+    padding: 0;
+    position: relative;
+  }
+  .banner-img {
+    width: 100%;
+    height: 18vh;      /* smaller, clean look */
+    object-fit: cover; /* crop nicely */
+    display: block;
+  }
+  @media (max-width: 650px){
+    .banner-img { height: 14vh; }
+  }
+  

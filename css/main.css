@@ -1,0 +1,41 @@
+/* Base */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #111827;
+  background: #ffffff;
+}
+img { max-width: 100%; display: block; }
+
+/* Shared page layout (Home / Projects) */
+.page-main { display: grid; place-items: center; padding: 1.5rem 0; }
+.one-col { width: 80%; max-width: 1100px; }
+.two-col {
+  width: 80%; max-width: 1100px;
+  display: grid; grid-template-columns: 50% 50%;
+  gap: 1rem; height: 50vh;
+}
+.two-col .col {
+  position: relative; overflow: hidden;
+  border: 1px solid #e5e7eb; border-radius: .75rem;
+  background: #f8fafc;
+}
+.photo-col img { width: 100%; height: 100%; object-fit: cover; }
+.text-col { display: grid; }
+.text-wrap {
+  padding: 1rem; overflow: auto;
+  text-align: center; text-align-last: center;
+}
+.fun-fact { width: 80%; max-width: 1100px; margin-top: 1rem; text-align: center; }
+
+/* Projects */
+.project-row .clickable { cursor: pointer; }
+
+/* Mobile collapse */
+@media (max-width: 650px){
+  .two-col { grid-template-columns: 100%; height: auto; }
+  .text-wrap { overflow: visible; }
+}

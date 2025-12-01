@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects – Adhvik</title>
+
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+
+<body>
+
+  <header class="banner">
+    <img src="images/banner.jpg" class="banner-img" alt="banner">
+  </header>
+
+  <nav class="topnav">
+    <div class="nav-inner">
+      <div class="nav-left">Adhvik’s Website</div>
+
+      <button id="menuBtn" class="menu-btn">
+        <img src="images/menu-bar.png" alt="Menu">
+      </button>
+
+      <ul id="navLinks" class="nav-right">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="piano.html">Piano</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page-main">
+
+    <section class="one-col" style="text-align:center;">
+      <h1>Projects</h1>
+      <p>Click an image to view project details.</p>
+      <hr style="width: 80%;">
+    </section>
+
+    <section class="two-col project-row">
+      <div class="col photo-col">
+        <a href="piano.html">
+          <img src="images/piano.jpeg" class="clickable" alt="Piano project">
+        </a>
+      </div>
+      <div class="col text-col">
+        <div class="text-wrap">
+          <h2>JavaScript Piano</h2>
+          <p>
+            An interactive piano built using HTML, CSS, and JavaScript.
+            <a href="piano.html">Try it now!</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="one-col" style="text-align:center;">
+      <hr style="width: 70%;">
+      <h3>More coming soon!</h3>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      © <span id="year"></span> Adhvik Kunal Kolar
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

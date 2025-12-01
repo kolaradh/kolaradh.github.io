@@ -1,0 +1,98 @@
+/* ===================== Feedback List Page (processfeedback.html) ===================== */
+:root {
+    --primary: #007bff;
+    --primary-dark: #0056b3;
+    --text-dark: #333;
+    --bg-light: #f9fafc;
+  }
+  
+  /* Page layout */
+  .feedback-page {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 90vh;
+    padding: 2.5rem 1.2rem;
+    background: var(--bg-light);
+  }
+  
+  /* Card container */
+  .feedback-card {
+    background: #fff;
+    border-radius: 0.8rem;
+    box-shadow: 0 0.3rem 1.2rem rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+    max-width: 37.5rem; /* ≈600px */
+    width: 100%;
+    animation: fadeIn 0.4s ease;
+  }
+  
+  /* Header */
+  .feedback-card h2 {
+    display: flex;
+    align-items: center;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+  
+  .feedback-card h2::before {
+    content: "💬";
+    margin-right: 0.5rem;
+  }
+  
+  /* Individual feedback entries */
+  .feedback-entry {
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+  }
+  
+  .feedback-entry:last-child {
+    border-bottom: none;
+  }
+  
+  .feedback-entry strong {
+    color: var(--primary);
+    font-size: 1.1rem;
+  }
+  
+  .feedback-entry p {
+    margin: 0.25rem 0;
+    color: var(--text-dark);
+  }
+  
+  /* Return home button */
+  .return-btn {
+    display: inline-block;
+    margin-top: 1.2rem;
+    padding: 0.6rem 1.1rem;
+    background-color: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 0.4rem;
+    font-weight: 500;
+    transition: background 0.3s ease;
+  }
+  
+  .return-btn:hover {
+    background-color: var(--primary-dark);
+  }
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(0.6rem); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Responsive layout */
+  @media (max-width: 40rem) { /* ≈640px */
+    .feedback-card {
+      padding: 1.5rem;
+      border-radius: 0.6rem;
+    }
+    .feedback-card h2 {
+      font-size: 1.2rem;
+    }
+  }
+  

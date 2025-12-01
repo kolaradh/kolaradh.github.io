@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume – Adhvik Kunal Kolar</title>
+
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+
+  <style>
+    .pdf-container {
+      width: 100%;
+      height: 92vh;
+      border: none;
+    }
+    .download-link {
+      text-align: center;
+      margin: 1rem;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="banner">
+    <img src="images/banner.jpg" alt="banner" class="banner-img">
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="topnav">
+    <div class="nav-inner">
+      <div class="nav-left">Adhvik’s Website</div>
+
+      <button id="menuBtn" class="menu-btn">
+        <img src="images/menu-bar.png" alt="Menu">
+      </button>
+
+      <ul id="navLinks" class="nav-right">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="piano.html">Piano</a></li>
+        <li>
+          <a class="linkedin"
+             href="https://www.linkedin.com/in/adhvik-kunal-kolar-56a18b255/"
+             target="_blank">
+             <img class="icon" src="images/social-linkedin.png">
+             <span class="text">LinkedIn</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <div class="download-link">
+      <a href="CV_Adhvik_Grad.pdf" download>📄 Download Resume (PDF)</a>
+    </div>
+
+    <iframe class="pdf-container" src="CV_Adhvik_Grad.pdf"></iframe>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      © <span id="year"></span> Adhvik Kunal Kolar
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>

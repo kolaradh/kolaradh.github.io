@@ -1,0 +1,127 @@
+/* ================= FEEDBACK FORM STYLE (rubric-compliant) ================= */
+
+:root {
+    --feedback-primary: #007bff;
+    --feedback-primary-hover: #0056b3;
+    --feedback-shadow: rgba(0, 0, 0, 0.25);
+    --feedback-bg: #fff;
+  }
+  
+  /* Floating Button */
+  #feedback-toggle {
+    position: fixed;
+    bottom: 2%;
+    right: 2%;
+    z-index: 1100;
+    background-color: var(--feedback-primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 3.5rem; /* ~56px */
+    height: 3.5rem;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 0.25rem 0.4rem var(--feedback-shadow);
+    transition: background 0.3s ease;
+  }
+  
+  #feedback-toggle:hover {
+    background-color: var(--feedback-primary-hover);
+  }
+  
+  /* Popup Container */
+  #feedback-container {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--feedback-bg);
+    padding: 1.6rem 2rem;
+    border-radius: 0.6rem;
+    box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.3);
+    z-index: 1090;
+    width: 90%;
+    max-width: 22rem; /* ~350px */
+    animation: fadeIn 0.3s ease;
+  }
+  
+  /* Form layout */
+  #feedback-form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  #feedback-form h3 {
+    margin-bottom: 0.6rem;
+    text-align: center;
+    color: var(--feedback-primary);
+    font-size: 1.2rem;
+  }
+  
+  #feedback-form input,
+  #feedback-form textarea {
+    margin-bottom: 0.6rem;
+    padding: 0.6rem;
+    border-radius: 0.3rem;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 0.9rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  #feedback-form button {
+    background-color: var(--feedback-primary);
+    color: white;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    margin-top: 0.3rem;
+    transition: background 0.3s ease;
+  }
+  
+  #feedback-form button:hover {
+    background-color: var(--feedback-primary-hover);
+  }
+  
+  /* Close (X) button */
+  #close-feedback {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.7rem;
+    background: none;
+    border: none;
+    color: #555;
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+  }
+  
+  #close-feedback:hover {
+    color: #d00;
+  }
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translate(-50%, -45%); }
+    to { opacity: 1; transform: translate(-50%, -50%); }
+  }
+  
+  /* Responsive Layout */
+  @media (max-width: 40rem) { /* ~640px */
+    #feedback-container {
+      width: 92%;
+      max-width: none;
+      padding: 1.2rem;
+    }
+    #feedback-toggle {
+      width: 3.2rem;
+      height: 3.2rem;
+      font-size: 1.2rem;
+    }
+  }
+  
